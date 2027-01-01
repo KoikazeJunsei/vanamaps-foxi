@@ -6,6 +6,7 @@
 > - **Server:** the **XI: Forever Offline (FOXI)** fork's server data (local bestiary, Track, Wide Scan POIs). The NM Watch timers need `server\modules\custom\late\nmwatch.lua` on the server and a server restart.
 > - **Renderer:** `d3d11` or `d3d12` for the in-world trail (`vana.world.to_screen`).
 > - **Optional:** the XICombinedMaps HD map pack (via pivot) for HD maps; otherwise the game's own maps are used.
+
 > **FOXI fork:** This is the XI: Forever Offline (FOXI) build of VanaMaps for VanaCore.
 > Upstream: https://github.com/CatsAndBoats/cexi-addons/tree/main/addons/vanacore/vanamaps
 > Original addon and credits belong to the CatsAndBoats / CatsEyeXI authors.
